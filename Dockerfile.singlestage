@@ -1,0 +1,12 @@
+# This is a single-stage Dockerfile for the AmexLandingPage application.
+# It uses the .NET SDK image as the base image and copies the application files into the container.
+FROM mcr.microsoft.com/dotnet/sdk:10.0
+WORKDIR /src
+COPY *.csproj .
+RUN dotnet restore
+COPY . .
+RUN dotnet publish -c Release -o /app/publish
+WORKDIR /app/publish
+ENV ASPNETCORE_URLS=http://+:5000
+EXPOSE 5000
+ENTRYPOINT ["dotnet", "AmexLandingPage.dll"]

@@ -1,0 +1,21 @@
+# .NET Build Artifacts
+**/bin/
+**/obj/
+**/out/
+**/publish/
+artifacts/
+
+# Visual Studio & VS Code temporary / configuration files
+**/.vs/
+**/.vscode/
+**/.idea/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+
+# Source Control & Environments
+**/.git/
+**/.gitignore
+**/.env
+**/.env.*
